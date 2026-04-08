@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+
+  <!-- アプリ基本情報 -->
+  <key>CFBundleDisplayName</key>
+  <string>CineMatch</string>
+
+  <key>CFBundleIdentifier</key>
+  <string>com.yourname.cinematch</string>
+
+  <key>CFBundleVersion</key>
+  <string>1</string>
+
+  <key>CFBundleShortVersionString</key>
+  <string>1.0.0</string>
+
+  <!-- ネットワーク通信の許可（TMDB API / YouTube） -->
+  <key>NSAppTransportSecurity</key>
+  <dict>
+    <key>NSAllowsArbitraryLoads</key>
+    <false/>
+    <key>NSExceptionDomains</key>
+    <dict>
+      <key>api.themoviedb.org</key>
+      <dict>
+        <key>NSExceptionAllowsInsecureHTTPLoads</key>
+        <false/>
+        <key>NSIncludesSubdomains</key>
+        <true/>
+      </dict>
+      <key>image.tmdb.org</key>
+      <dict>
+        <key>NSExceptionAllowsInsecureHTTPLoads</key>
+        <false/>
+        <key>NSIncludesSubdomains</key>
+        <true/>
+      </dict>
+    </dict>
+  </dict>
+
+  <!-- 外部リンクを開く許可（YouTube / LINE / X） -->
+  <key>LSApplicationQueriesSchemes</key>
+  <array>
+    <string>youtube</string>
+    <string>line</string>
+    <string>twitter</string>
+    <string>instagram</string>
+  </array>
+
+  <!-- 画面の向き（縦のみ） -->
+  <key>UISupportedInterfaceOrientations</key>
+  <array>
+    <string>UIInterfaceOrientationPortrait</string>
+  </array>
+
+  <!-- ダークモード対応 -->
+  <key>UIUserInterfaceStyle</key>
+  <string>Automatic</string>
+
+  <!-- ステータスバー -->
+  <key>UIStatusBarStyle</key>
+  <string>UIStatusBarStyleDarkContent</string>
+  <key>UIViewControllerBasedStatusBarAppearance</key>
+  <false/>
+
+  <!-- TMDB帰属表示（利用規約で必須） -->
+  <key>NSHumanReadableCopyright</key>
+  <string>This product uses the TMDB API but is not endorsed or certified by TMDB.</string>
+
+</dict>
+</plist>
